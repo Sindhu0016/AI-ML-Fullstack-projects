@@ -1,0 +1,19 @@
+body {
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  color: #ffffff !important;
+}
+
+.full-img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+.carousel-inner.full-height {
+  height: 100vh;
+}
